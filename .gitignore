@@ -1,0 +1,37 @@
+# Gradle / Android
+.gradle/
+build/
+*/build/
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+
+# Kotlin / Java
+.kotlin/
+*.class
+
+# Generated APK/AAB outputs
+*.apk
+*.aab
+!releases/*.apk
+
+# Large JVM crash dumps
+*.hprof
+hs_err_pid*
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Signing secrets
+*.jks
+*.keystore
+keystore.properties
+.aider*
+
+# Local benchmark & scratch reports
+_local_reports/
+*.ps1
+*.sh
