@@ -80,11 +80,13 @@ Aplikasi ini membaca metadata rilis secara mandiri dari folder `releases/`:
 
 ---
 
-## 👤 Pengembang
+## 👥 Tim Pengembang
 
-Dikembangkan dan dikelola secara mandiri oleh:
+Proyek ini dikembangkan secara bersama oleh:
 - **rsvmusabb** ([@rsvmusabb](https://github.com/rsvmusabb))
-- Mahasiswa Universitas Gunadarma
+- **Gopyr / Gopan** ([@Gopyr](https://github.com/Gopyr)) - Naufal Brilyant Santoso
+
+*Mahasiswa Universitas Gunadarma*
 
 ---
 
