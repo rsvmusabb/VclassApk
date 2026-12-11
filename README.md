@@ -1,14 +1,20 @@
 # 🎓 V-Class Mobile (Gunadarma)
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Kotlin-2.0-7F52FF" alt="Kotlin 2.0">
+  <img src="https://img.shields.io/github/v/release/rsvmusabb/VclassApk" alt="Release">
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome">
+  <img src="https://img.shields.io/github/last-commit/rsvmusabb/VclassApk" alt="Last commit">
+  <img src="https://img.shields.io/github/repo-size/rsvmusabb/VclassApk" alt="Repo size">
+</p>
+
+<p align="center"><i>Login native · Multi akun · Dashboard tugas dan kuis · Forum diskusi · Pembaruan OTA</i></p>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=kotlin,androidstudio,gradle,github,md" alt="Tech"></p>
+
 > Klien mobile modern, cepat, dan responsif untuk Virtual Class (V-Class) dan Studentsite Universitas Gunadarma berbasis Android Native.
 
-[![Release](https://img.shields.io/github/v/release/rsvmusabb/VclassApk)](https://github.com/rsvmusabb/VclassApk/releases)
-[![Stars](https://img.shields.io/github/stars/rsvmusabb/VclassApk)](https://github.com/rsvmusabb/VclassApk/stargazers)
-[![Forks](https://img.shields.io/github/forks/rsvmusabb/VclassApk)](https://github.com/rsvmusabb/VclassApk/network/members)
-
 Aplikasi ini dibuat buat mahasiswa Gunadarma yang mau buka VClass dan Studentsite langsung dari HP, tanpa harus buka browser yang berat. Semua yang penting buat kuliah, tugas, kuis, sampai forum, ada di satu tempat.
-
----
 
 ## 📱 Fitur Utama
 
