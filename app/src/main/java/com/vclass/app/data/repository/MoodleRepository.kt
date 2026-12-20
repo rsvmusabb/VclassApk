@@ -312,7 +312,6 @@ class MoodleRepository {
                 if (response.isSuccessful) {
                     val rawBody = response.body()?.string().orEmpty()
                     Log.d("ForumDebug", "Main API raw body length: ${rawBody.length}")
-                    Log.d("ForumDebug", "Main API raw body (first 500): ${rawBody.take(500)}")
 
                     if (rawBody.isBlank()) {
                         Log.d("ForumDebug", "Main API returned empty body, returning empty result")
