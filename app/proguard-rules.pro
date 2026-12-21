@@ -27,3 +27,10 @@
 -keepclassmembers class * extends androidx.datastore.preferences.protobuf.GeneratedMessageLite {
     <fields>;
 }
+
+# Strip verbose/debug logs from release builds so session data and API
+# payloads never reach logcat on user devices.
+-assumenosideeffects class android.util.Log {
+    public static *** v(...);
+    public static *** d(...);
+}

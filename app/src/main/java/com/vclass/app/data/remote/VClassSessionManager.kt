@@ -83,7 +83,7 @@ object VClassSessionManager {
      */
     suspend fun login(username: String, password: String): Result<String> = withContext(Dispatchers.IO) {
         try {
-            Log.d(TAG, "Starting VClass web login for user: $username")
+            Log.d(TAG, "Starting VClass web login")
 
             // 1. GET login page to obtain initial logintoken and session cookie
             val getRequest = Request.Builder()
@@ -161,7 +161,7 @@ object VClassSessionManager {
             sesskey = extractedSesskey
             currentUsername = username.trim()
 
-            Log.d(TAG, "Login SUCCESS! Sesskey: $sesskey, User: $currentUsername")
+            Log.d(TAG, "Login SUCCESS")
             Result.success(sesskey)
         } catch (e: Exception) {
             Log.e(TAG, "Exception during login: ${e.message}", e)
